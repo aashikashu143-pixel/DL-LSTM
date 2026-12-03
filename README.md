@@ -270,7 +270,8 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 
 ## Loss Vs Epoch Plot
 
-<img width="712" height="565" alt="image" src="https://github.com/user-attachments/assets/7bad7b24-69ad-4075-af07-13ea78ad129b" />
+
+<img width="887" height="657" alt="image" src="https://github.com/user-attachments/assets/d21b6fcf-3f84-4c11-adfc-f3aff3a1ba1a" />
 
 
 
@@ -278,7 +279,7 @@ Include your plot here
 
 ### Sample Text Prediction
 
-<img width="357" height="480" alt="image" src="https://github.com/user-attachments/assets/587c8e9d-98cd-46db-976c-5c8090e175d8" />
+<img width="1230" height="1279" alt="WhatsApp Image 2026-12-03 at 1 24 02 PM" src="https://github.com/user-attachments/assets/763ac2a2-641a-42e6-bf54-d23912ad028a" />
 
 
 Include your sample text prediction here
