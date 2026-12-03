@@ -217,7 +217,7 @@ def evaluate_model(model, test_loader, X_test, y_test):
 train_losses, val_losses = train_model(model, train_loader, test_loader, loss_fn, optimizer, epochs=3)
 evaluate_model(model, test_loader, X_test, y_test)
 
-print('Name:AAASHIK.A')
+print('Name:AASHIK.A')
 print('Register Number: 212225040005')
 history_df = pd.DataFrame({'loss': train_losses, 'Val_loss':val_losses})
 history_df.plot(title='Loss over Epochs')
@@ -243,8 +243,8 @@ preds = torch.argmax(output, dim=-1).squeeze().cpu().numpy()
 true = y_test[i].numpy()
 
 # Printing user details (Fill in your own information)
-print('Name: ANURANJAN B')
-print('Register Number: 212225040025')
+print('Name: AASHIK.A')
+print('Register Number: 212225040005')
 
 # Print header for the output table
 print("{:<15} {:<10} {}".format("Word", "True", "Pred"))
@@ -270,10 +270,20 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 
 ## Loss Vs Epoch Plot
 
+<img width="712" height="565" alt="image" src="https://github.com/user-attachments/assets/7bad7b24-69ad-4075-af07-13ea78ad129b" />
+
+
+
 Include your plot here
 
 ### Sample Text Prediction
+
+<img width="357" height="480" alt="image" src="https://github.com/user-attachments/assets/587c8e9d-98cd-46db-976c-5c8090e175d8" />
+
+
 Include your sample text prediction here
 
 ## RESULT
-Include your result here
+
+Thus, an LSTM-based model for recognizing the named entities in the text has been developed successfully.
+
